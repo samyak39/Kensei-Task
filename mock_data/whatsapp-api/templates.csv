@@ -1,0 +1,3 @@
+name,language,category,status,body_text,header_text
+show_reminder,en_US,UTILITY,APPROVED,Reminder: {{1}} at {{2}}. Doors info in the calendar.,
+thanks_note,en_US,UTILITY,APPROVED,Thanks for coming out to {{1}}.,

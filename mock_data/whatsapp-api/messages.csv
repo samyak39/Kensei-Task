@@ -1,0 +1,4 @@
+message_id,conversation_id,direction,from_wa_id,to_wa_id,type,text,template_name,status,sent_at
+wam-301,conv-201,inbound,15035550189,15035550100,text,"Proofs for the 6th are in the drive. Sent you a voice note with my notes, give it a listen.",,delivered,2026-11-02T01:25:00Z
+wam-302,conv-201,outbound,15035550100,15035550189,text,"thanks, will look tonight",,sent,2026-11-02T04:10:00Z
+wam-303,conv-202,inbound,15035550312,15035550100,text,"poster is basically there. lets get it up this week, people keep asking about the 6th",,delivered,2026-11-03T18:00:00Z

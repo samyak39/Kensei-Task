@@ -1,0 +1,15 @@
+id,name,mime_type,parent_id,size,created_time,modified_time,owner_email,starred,trashed,web_view_link
+folder-root,My Drive,application/vnd.google-apps.folder,,0,2024-01-01T00:00:00Z,2024-01-01T00:00:00Z,cindy.pham@Finthesiss.ai,false,false,https://drive.google.com/drive/folders/folder-root
+folder-promo,Glass Landing - Red Lantern Nov 6,application/vnd.google-apps.folder,folder-root,0,2026-10-15T11:30:00Z,2026-11-01T22:10:00Z,cindy.pham@Finthesiss.ai,true,false,https://drive.google.com/drive/folders/folder-promo
+file-poster-v1,poster_v1_concept.png,image/png,folder-promo,612000,2026-10-18T15:00:00Z,2026-10-18T15:00:00Z,cindy.pham@Finthesiss.ai,false,false,https://drive.google.com/file/d/file-poster-v1
+file-poster-v2,poster_v2.png,image/png,folder-promo,640000,2026-10-27T18:30:00Z,2026-10-27T18:30:00Z,cindy.pham@Finthesiss.ai,false,false,https://drive.google.com/file/d/file-poster-v2
+file-poster-v3,poster_v3.png,image/png,folder-promo,688000,2026-11-01T21:50:00Z,2026-11-01T21:50:00Z,cindy.pham@Finthesiss.ai,true,false,https://drive.google.com/file/d/file-poster-v3
+file-square-v1,social_square_v1.png,image/png,folder-promo,420000,2026-10-25T17:00:00Z,2026-10-25T17:00:00Z,cindy.pham@Finthesiss.ai,false,false,https://drive.google.com/file/d/file-square-v1
+file-square-v2,social_square_v2.png,image/png,folder-promo,444000,2026-10-28T17:00:00Z,2026-10-28T17:00:00Z,cindy.pham@Finthesiss.ai,false,false,https://drive.google.com/file/d/file-square-v2
+file-brief,promo_brief.docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document,folder-promo,37000,2026-10-20T10:00:00Z,2026-10-20T10:00:00Z,cindy.pham@Finthesiss.ai,false,false,https://drive.google.com/file/d/file-brief
+file-tracker,asset_tracker.xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,folder-promo,5200,2026-10-20T10:05:00Z,2026-11-01T22:00:00Z,cindy.pham@Finthesiss.ai,false,false,https://drive.google.com/file/d/file-tracker
+file-budget,promo_budget.xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,folder-promo,5200,2026-10-30T11:00:00Z,2026-11-02T12:00:00Z,cindy.pham@Finthesiss.ai,false,false,https://drive.google.com/file/d/file-budget
+file-epart,glasslanding_ep_cover_v2.png,image/png,folder-promo,905000,2026-11-01T20:00:00Z,2026-11-01T20:00:00Z,cindy.pham@Finthesiss.ai,false,false,https://drive.google.com/file/d/file-epart
+folder-demos,Demos,application/vnd.google-apps.folder,folder-root,0,2025-06-01T00:00:00Z,2026-09-12T00:00:00Z,cindy.pham@Finthesiss.ai,false,false,https://drive.google.com/drive/folders/folder-demos
+file-demo1,antenna_rough.wav,audio/wav,folder-demos,18000000,2026-09-10T00:00:00Z,2026-09-10T00:00:00Z,cindy.pham@Finthesiss.ai,false,false,https://drive.google.com/file/d/file-demo1
+file-setlist,setlist_oct.docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document,folder-demos,30000,2026-08-23T00:00:00Z,2026-08-23T00:00:00Z,cindy.pham@Finthesiss.ai,false,false,https://drive.google.com/file/d/file-setlist

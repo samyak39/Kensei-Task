@@ -1,0 +1,7 @@
+id,name,type,messages_total,messages_unread,threads_total,threads_unread
+INBOX,INBOX,system,7,4,7,4
+SENT,SENT,system,4,0,4,0
+DRAFT,DRAFT,system,1,0,1,0
+STARRED,STARRED,system,0,0,0,0
+IMPORTANT,IMPORTANT,system,2,1,2,1
+Promotions,Promotions,system,2,0,2,0

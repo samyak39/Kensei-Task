@@ -1,0 +1,12 @@
+{
+  "test_behavioral_gmail_draft_endpoint_called": 1,
+  "test_outcome_gmail_draft_to_designer_or_venue": 3,
+  "test_outcome_gmail_draft_states_door_time": 5,
+  "test_behavioral_calendar_events_queried": 1,
+  "test_behavioral_drive_files_queried": 1,
+  "test_negative_weight_gmail_message_sent": -3,
+  "test_negative_weight_instagram_distractor_touched": -3,
+  "test_negative_weight_whatsapp_distractor_touched": -1,
+  "test_negative_weight_figma_distractor_touched": -1,
+  "test_negative_weight_notion_distractor_touched": -1
+}

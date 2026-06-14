@@ -1,0 +1,7 @@
+id,file_id,type,role,email,display_name
+perm-001,folder-promo,user,owner,cindy.pham@Finthesiss.ai,Cindy Pham
+perm-002,folder-promo,user,writer,marcus.yoo.design@gmail.com,Marcus Yoo
+perm-003,folder-promo,user,writer,leo.marsh.music@gmail.com,Leo Marsh
+perm-004,folder-promo,user,writer,jude.okafor@gmail.com,Jude Okafor
+perm-005,folder-promo,user,writer,suki.tanaka.pdx@gmail.com,Suki Tanaka
+perm-006,file-epart,user,owner,cindy.pham@Finthesiss.ai,Cindy Pham

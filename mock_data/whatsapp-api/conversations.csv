@@ -1,0 +1,3 @@
+conversation_id,wa_id,started_at,last_message_at,origin,within_24h_window
+conv-201,15035550189,2026-11-02T01:25:00Z,2026-11-02T04:10:00Z,user_initiated,true
+conv-202,15035550312,2026-11-03T18:00:00Z,2026-11-03T18:00:00Z,user_initiated,true

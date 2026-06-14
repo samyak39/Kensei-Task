@@ -1,0 +1,6 @@
+event_id,email,display_name,response_status,optional,organizer
+evt-201,cindy.pham@Finthesiss.ai,Cindy Pham,accepted,false,true
+evt-201,marcus.yoo.design@gmail.com,Marcus Yoo,accepted,true,false
+evt-201,jude.okafor@gmail.com,Jude Okafor,accepted,false,false
+evt-201,leo.marsh.music@gmail.com,Leo Marsh,accepted,false,false
+evt-201,suki.tanaka.pdx@gmail.com,Suki Tanaka,needsAction,false,false

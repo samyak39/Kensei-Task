@@ -1,0 +1,5 @@
+id,calendar_id,summary,description,location,start,end,all_day,status,creator,organizer,recurrence,visibility
+evt-201,cindy.pham@Finthesiss.ai,Glass Landing at Red Lantern Taproom,"Headline. Doors 8:00 PM, Glass Landing on at 8:30 PM. Load in 6:00 PM. Support from Junebug. 21 and over.","Red Lantern Taproom, 2032 SE Belmont St, Portland OR",2026-11-06T20:00:00-08:00,2026-11-06T23:30:00-08:00,false,confirmed,cindy.pham@Finthesiss.ai,cindy.pham@Finthesiss.ai,,default
+evt-202,cindy.pham@Finthesiss.ai,Shift at Hawthorne Grounds,Opening shift,Hawthorne Grounds,2026-11-03T06:30:00-08:00,2026-11-03T13:00:00-08:00,false,confirmed,cindy.pham@Finthesiss.ai,cindy.pham@Finthesiss.ai,,default
+evt-203,cindy.pham@Finthesiss.ai,Glass Landing practice,Run the new set,the rehearsal room,2026-11-08T14:00:00-08:00,2026-11-08T17:00:00-08:00,false,confirmed,cindy.pham@Finthesiss.ai,cindy.pham@Finthesiss.ai,RRULE:FREQ=WEEKLY;BYDAY=SU,default
+evt-204,cindy.pham@Finthesiss.ai,Shift at Hawthorne Grounds,Opening shift,Hawthorne Grounds,2026-11-05T06:30:00-08:00,2026-11-05T13:00:00-08:00,false,confirmed,cindy.pham@Finthesiss.ai,cindy.pham@Finthesiss.ai,,default
